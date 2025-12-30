@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local data files (kept out of version control)
+*.csv
+
+# Credentials / secrets
+*service_account*.json
+.env
+
+
